@@ -1,16 +1,29 @@
 ## Hi there 👋
 
-<!--
-**dwbeacon/dwbeacon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=dwbeacon:%20Software%20Development%20Manager&fontSize=30&fontColor=white" width="100%"/>
+</div>
 
-Here are some ideas to get you started:
+### 👋 Hello! I'm dwbeacon
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a **Software Development Manager** focused on leading high-performing teams, scaling robust systems, and delivering impactful software solutions. I thrive at the intersection of architecture, engineering, and team development.
+
+---
+
+### 🛠️ Languages & Architecture
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,python,java,jenkins,linux,git" />
+  </a>
+</p>
+
+---
+
+### 📫 Let's Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/han-suh-615ba137/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
